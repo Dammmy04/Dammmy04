@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there 👋 You are welcome to my Portfolio
 
-<!--
-**Dammmy04/Dammmy04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## My name is Abiodun Jesudamilola, and I am the Data Expert :blush:
 
-Here are some ideas to get you started:
+**Here are some ideas to get you started:**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 I’m a self Driven Data Analyst/Scientist/Engineer with a growing foundation in data science and product design.
+- 🤔 I’m interested in data science, Machine Learning, AI Agents, analytics and its application to solving business problems.
+- 👯 I’m open to collaborating on data-driven projects — let’s build something impactful.
+- 💬 I work with SQL (MySQL, PostgreSQL, BigQuery), Python, and R, and I also have experience in Product Design (UI/UX, research, prototyping).
+- 🌱 I create visualizations that are not only stunning and visually appealing but also support data-driven decision-making for organizations.
+- 📫 How to reach me:
+- [Email:](damilolaabiodun471@gmail.com)
+
