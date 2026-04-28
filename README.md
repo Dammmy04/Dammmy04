@@ -2,7 +2,7 @@
 
 ## My name is Abiodun Jesudamilola, and I am the Data Expert :blush:
 
-**Here are some ideas to get you started:**
+**Here are some things about me:**
 
 - 🔭 I’m a self Driven Data Analyst/Scientist/Engineer with a growing foundation in data science and product design.
 - 🤔 I’m interested in data science, Machine Learning, AI Agents, analytics and its application to solving business problems.
